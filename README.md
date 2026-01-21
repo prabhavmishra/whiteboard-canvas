@@ -1,6 +1,6 @@
 # Real-Time Collaborative Canvas
 
-This is a minimal implementation of a real-time drawing app for the coding assignment. I kept things strict to the requirements: vanilla JavaScript, no frontend frameworks, and a simple Node.js + Socket.io backend.
+This is a minimal implementation of a real-time drawing app for the coding assignment. I kept things pretty simple: vanilla JavaScript, no frontend frameworks, and a simple Node.js + Socket.io backend.
 
 The simplified approach helps keep the code readable and the logic easy to follow—especially the "undo/redo" system, which relies on replaying history rather than saving pixel data.
 
@@ -41,4 +41,4 @@ The server is the source of truth. It stores a list of operations (not an image)
 - **Eraser**: It's technically just painting white strokes over the canvas. Simple but effective for this demo.
 - **Scaling**: I didn't add complex responsiveness for mobile since the focus was on the sync logic.
 
-Took about 2-3 hours to put this together. Let me know if you have any questions about the architecture!
+Let me know if you have any questions about the architecture!
